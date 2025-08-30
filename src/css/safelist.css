@@ -1,0 +1,6 @@
+/* Safelist using inline source */
+@source inline("bg-red bg-red-300 bg-blue bg-blue-300 bg-brown bg-brown-300 bg-gold bg-gold-300");
+@source inline("bg-red-light bg-blue-light bg-brown-light bg-gold-light");
+@source inline("{sm:,lg:,xl:}grid-cols-{2,3,4}");
+@source inline("{my,mt,mb}-{0,4,8,12,16,20,24,28}");
+@source inline("max-w-{xs,sm,md,lg,xl,2xl,3xl,4xl,5xl,6xl,7xl,full,none,prose,screen-sm,screen-md,screen-lg,screen-xl,screen-2xl}");
